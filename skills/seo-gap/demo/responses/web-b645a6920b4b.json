@@ -1,0 +1,277 @@
+{
+ "digest": {
+  "headings": [
+   {
+    "level": 1,
+    "text": "I Analyzed 10 Web Analytics Tools - Ranked by Our Usage Data"
+   },
+   {
+    "level": 2,
+    "text": "I ranked 10 web analytics tools for 2026 by detection data across millions of domains. Privacy tools mostly replace Google Analytics; product tools don't."
+   },
+   {
+    "level": 2,
+    "text": "The 10 Best Web Analytics Tools at a Glance"
+   },
+   {
+    "level": 2,
+    "text": "What Are Web Analytics Tools?"
+   },
+   {
+    "level": 2,
+    "text": "How I Picked and Ranked These 10 Web Analytics Tools"
+   },
+   {
+    "level": 2,
+    "text": "1. Google Analytics 4"
+   },
+   {
+    "level": 3,
+    "text": "How Google Analytics 4 works"
+   },
+   {
+    "level": 3,
+    "text": "Who is Google Analytics 4 for?"
+   },
+   {
+    "level": 3,
+    "text": "Pricing plans"
+   },
+   {
+    "level": 3,
+    "text": "Pros and cons"
+   },
+   {
+    "level": 3,
+    "text": "What users say about Google Analytics 4"
+   },
+   {
+    "level": 3,
+    "text": "Ten years in this dashboard, and it keeps getting harder"
+   },
+   {
+    "level": 3,
+    "text": "Google Analytics 4 in our data"
+   },
+   {
+    "level": 2,
+    "text": "2. Cloudflare Web Analytics"
+   },
+   {
+    "level": 3,
+    "text": "Who is Cloudflare Web Analytics for?"
+   },
+   {
+    "level": 3,
+    "text": "Pros and cons"
+   },
+   {
+    "level": 2,
+    "text": "3. Matomo"
+   },
+   {
+    "level": 3,
+    "text": "How Matomo works"
+   },
+   {
+    "level": 3,
+    "text": "Who is Matomo for?"
+   },
+   {
+    "level": 3,
+    "text": "Pricing plans"
+   },
+   {
+    "level": 3,
+    "text": "Pros and cons"
+   },
+   {
+    "level": 3,
+    "text": "Matomo in our data"
+   },
+   {
+    "level": 2,
+    "text": "4. Yandex Metrica"
+   },
+   {
+    "level": 2,
+    "text": "5. PostHog"
+   },
+   {
+    "level": 3,
+    "text": "How PostHog works"
+   },
+   {
+    "level": 3,
+    "text": "Who is PostHog for?"
+   },
+   {
+    "level": 3,
+    "text": "Pricing plans"
+   },
+   {
+    "level": 3,
+    "text": "Pros and cons"
+   },
+   {
+    "level": 3,
+    "text": "What users say about PostHog"
+   },
+   {
+    "level": 3,
+    "text": "What I've found running PostHog"
+   },
+   {
+    "level": 3,
+    "text": "PostHog in our data"
+   },
+   {
+    "level": 2,
+    "text": "6. Plausible"
+   },
+   {
+    "level": 3,
+    "text": "How Plausible works"
+   },
+   {
+    "level": 3,
+    "text": "Who is Plausible for?"
+   },
+   {
+    "level": 3,
+    "text": "Pricing plans"
+   },
+   {
+    "level": 3,
+    "text": "Pros and cons"
+   },
+   {
+    "level": 3,
+    "text": "Plausible in our data"
+   },
+   {
+    "level": 2,
+    "text": "7. Adobe Analytics"
+   },
+   {
+    "level": 3,
+    "text": "Who is Adobe Analytics for?"
+   },
+   {
+    "level": 3,
+    "text": "Pros and cons"
+   },
+   {
+    "level": 2,
+    "text": "8. Umami"
+   },
+   {
+    "level": 3,
+    "text": "Who is Umami for?"
+   },
+   {
+    "level": 3,
+    "text": "Pricing plans"
+   },
+   {
+    "level": 3,
+    "text": "Pros and cons"
+   },
+   {
+    "level": 2,
+    "text": "9. Fathom Analytics"
+   },
+   {
+    "level": 3,
+    "text": "Who is Fathom Analytics for?"
+   },
+   {
+    "level": 3,
+    "text": "Pricing plans"
+   },
+   {
+    "level": 3,
+    "text": "Pros and cons"
+   },
+   {
+    "level": 2,
+    "text": "10. TinyAnalytics"
+   },
+   {
+    "level": 3,
+    "text": "How TinyAnalytics works"
+   },
+   {
+    "level": 3,
+    "text": "Who is TinyAnalytics for?"
+   },
+   {
+    "level": 3,
+    "text": "Pricing plans"
+   },
+   {
+    "level": 3,
+    "text": "Pros and cons"
+   },
+   {
+    "level": 2,
+    "text": "Privacy Tools Mostly Replace Google Analytics. Product Tools Sit Beside It."
+   },
+   {
+    "level": 2,
+    "text": "How to Choose the Right Web Analytics Tool for Your Stack"
+   },
+   {
+    "level": 2,
+    "text": "Frequently Asked Questions About Web Analytics Tools"
+   },
+   {
+    "level": 3,
+    "text": "What are the top 10 web analytics tools?"
+   },
+   {
+    "level": 3,
+    "text": "What are the best free web analytics tools in 2026?"
+   },
+   {
+    "level": 3,
+    "text": "Is Google Analytics still the best web analytics tool?"
+   },
+   {
+    "level": 3,
+    "text": "What open source web analytics tools are worth using?"
+   },
+   {
+    "level": 3,
+    "text": "What's the difference between web analytics and product analytics tools?"
+   },
+   {
+    "level": 3,
+    "text": "Which web analytics tools work best without third-party cookies?"
+   },
+   {
+    "level": 3,
+    "text": "How much do the best web analytics tools cost in 2026?"
+   },
+   {
+    "level": 3,
+    "text": "What are examples of web analytics tools used in digital marketing?"
+   },
+   {
+    "level": 3,
+    "text": "Which web analytics tool is best for a SaaS company?"
+   },
+   {
+    "level": 3,
+    "text": "Can I run two web analytics tools at once?"
+   },
+   {
+    "level": 2,
+    "text": "Is It Worth Paying for Web Analytics in 2026?"
+   }
+  ],
+  "words": 8924,
+  "h1": "I Analyzed 10 Web Analytics Tools - Ranked by Our Usage Data",
+  "has": []
+ }
+}

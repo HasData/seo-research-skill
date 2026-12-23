@@ -1,0 +1,17 @@
+{
+  "name": "hasdata-seo-research",
+  "description": "SEO Research by HasData: why the pages above yours rank, on live Google.",
+  "owner": {
+    "name": "HasData",
+    "url": "https://hasdata.com"
+  },
+  "plugins": [
+    {
+      "name": "seo-research",
+      "source": "./",
+      "description": "Content gap and SERP analysis on live Google: your position, the format Google favors, what the pages above you cover, People Also Ask, AI Overview citations, rank tracking and keyword clusters, through HasData APIs.",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}

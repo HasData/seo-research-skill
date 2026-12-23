@@ -1,0 +1,140 @@
+{
+ "organicResults": [
+  {
+   "position": 1,
+   "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics ...",
+   "link": "https://plausible.io/"
+  },
+  {
+   "position": 2,
+   "title": "Simple Analytics",
+   "link": "https://www.simpleanalytics.com/"
+  },
+  {
+   "position": 3,
+   "title": "plausible/analytics: Open source, privacy-first web ...",
+   "link": "https://github.com/plausible/analytics"
+  },
+  {
+   "position": 4,
+   "title": "Fathom Analytics: Privacy-First Google Analytics Alternative",
+   "link": "https://usefathom.com/"
+  },
+  {
+   "position": 5,
+   "title": "Best Privacy-Friendly Analytics in 2026",
+   "link": "https://privacytools.io/stats"
+  },
+  {
+   "position": 6,
+   "title": "Privacy-focused web analytics: no cookies, no personal ...",
+   "link": "https://plausible.io/privacy-focused-web-analytics"
+  },
+  {
+   "position": 7,
+   "title": "The 9 best GDPR-compliant analytics tools",
+   "link": "https://posthog.com/compare/best-gdpr-compliant-analytics-tools"
+  },
+  {
+   "position": 8,
+   "title": "12 Analytics Tools for GDPR: Hosting, Cookies and Consent",
+   "link": "https://www.leadfeeder.com/blog/marketing-analytics/gpdr-analytics-alternatives/"
+  },
+  {
+   "position": 9,
+   "title": "6 GDPR-friendly Google Analytics alternatives - SEOS Design",
+   "link": "https://www.seosdesign.se/en/blog/google-analytics-alternatives"
+  }
+ ],
+ "relatedQuestions": [
+  {
+   "question": "What are the four types of analytics?"
+  },
+  {
+   "question": "Is web tracking illegal?"
+  },
+  {
+   "question": "Should I allow analytics on my iPhone?"
+  },
+  {
+   "question": "Is Google Analytics GDPR compliant in 2026?"
+  }
+ ],
+ "relatedSearches": [
+  {
+   "query": "Privacy friendly analytics tools"
+  },
+  {
+   "query": "Privacy friendly analytics free"
+  },
+  {
+   "query": "Privacy friendly analytics tools free"
+  },
+  {
+   "query": "Privacy friendly analytics software"
+  },
+  {
+   "query": "Privacy friendly analytics github"
+  },
+  {
+   "query": "Plausible Analytics"
+  },
+  {
+   "query": "Google Analytics alternative free"
+  },
+  {
+   "query": "Fathom Analytics"
+  }
+ ],
+ "aiOverview": {
+  "textBlocks": [
+   {
+    "type": "paragraph"
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "Plausible Analytics | Simple, privacy-friendly Google Analytics alternative",
+    "link": "https://plausible.io/",
+    "source": "Plausible Analytics"
+   },
+   {
+    "index": 1,
+    "title": "Simple Analytics",
+    "link": "https://www.simpleanalytics.com/",
+    "source": "Simple Analytics"
+   },
+   {
+    "index": 2,
+    "title": "GitHub",
+    "link": "https://github.com/plausible/analytics",
+    "source": "GitHub"
+   },
+   {
+    "index": 3,
+    "title": "Privacy-first analytics you can trust - Analytics Platform - Matomo",
+    "link": "https://matomo.org/",
+    "source": "Matomo"
+   },
+   {
+    "index": 4,
+    "title": "Fathom Analytics: Privacy-First Google Analytics Alternative",
+    "link": "https://usefathom.com/",
+    "source": "Fathom Analytics"
+   },
+   {
+    "index": 5,
+    "title": "Privacy-focused web analytics: no cookies, no personal data, no ...",
+    "link": "https://plausible.io/privacy-focused-web-analytics",
+    "source": "Plausible Analytics"
+   },
+   {
+    "index": 6,
+    "title": "Pirsch – The Best, Privacy-Friendly Google Analytics Alternative",
+    "link": "https://pirsch.io/",
+    "source": "Pirsch Analytics"
+   }
+  ]
+ }
+}

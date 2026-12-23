@@ -1,0 +1,389 @@
+{
+ "digest": {
+  "headings": [
+   {
+    "level": 1,
+    "text": "Best web analytics services for behavioral data insights"
+   },
+   {
+    "level": 5,
+    "text": "FEATURED"
+   },
+   {
+    "level": 5,
+    "text": "Table of Contents"
+   },
+   {
+    "level": 4,
+    "text": "Article summary"
+   },
+   {
+    "level": 3,
+    "text": "Key Takeaways"
+   },
+   {
+    "level": 2,
+    "text": "What are web analytics services?"
+   },
+   {
+    "level": 2,
+    "text": "Why behavioral data matters for enterprise teams"
+   },
+   {
+    "level": 3,
+    "text": "Turn behavioral data into faster answers."
+   },
+   {
+    "level": 2,
+    "text": "Best web analytics services overview"
+   },
+   {
+    "level": 3,
+    "text": "1. Fullstory"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "2. Contentsquare"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "3. Glassbox"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "4. Quantum Metric"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "5. Heap"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "6. Amplitude"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "7. Mixpanel"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "8. Pendo"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "9. LogRocket"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "10. PostHog"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "11. Google Analytics"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "12. Adobe Analytics"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "13. Hotjar"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "14. Matomo (formerly Piwik)"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 3,
+    "text": "15. Datadog"
+   },
+   {
+    "level": 4,
+    "text": "Pros"
+   },
+   {
+    "level": 4,
+    "text": "Cons"
+   },
+   {
+    "level": 4,
+    "text": "Pricing"
+   },
+   {
+    "level": 4,
+    "text": "Review"
+   },
+   {
+    "level": 2,
+    "text": "How to evaluate web analytics services"
+   },
+   {
+    "level": 2,
+    "text": "Find the behavioral layer your analytics stack is missing"
+   },
+   {
+    "level": 3,
+    "text": "See Fullstory in action."
+   },
+   {
+    "level": 4,
+    "text": "Tags"
+   },
+   {
+    "level": 3,
+    "text": "Web analytics services FAQ"
+   },
+   {
+    "level": 3,
+    "text": "What are web analytics services?"
+   },
+   {
+    "level": 3,
+    "text": "What are the top web analytics services?"
+   },
+   {
+    "level": 3,
+    "text": "Which web analytics service is best for enterprise teams?"
+   },
+   {
+    "level": 3,
+    "text": "Do I need multiple web analytics tools?"
+   },
+   {
+    "level": 2,
+    "text": "Featured"
+   },
+   {
+    "level": 2,
+    "text": "Additional Resources"
+   }
+  ],
+  "words": 6024,
+  "h1": "Best web analytics services for behavioral data insights",
+  "has": []
+ }
+}

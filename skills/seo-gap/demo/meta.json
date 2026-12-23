@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-12-23T08:53:48+00:00",
+  "gap": [
+    "best website analytics tools",
+    "https://www.simpleanalytics.com/web-analytics-tools"
+  ],
+  "commands": [
+    "gap \"best website analytics tools\" https://www.simpleanalytics.com/web-analytics-tools",
+    "gap \"best website analytics tools\" simpleanalytics.com",
+    "rank simpleanalytics.com \"website analytics tool\" \"best website analytics tools\" \"google analytics alternative\" \"privacy friendly analytics\" \"cookie free analytics\" \"free website analytics\"",
+    "paa \"website analytics tool\"",
+    "clusters \"website analytics tool\" \"best website analytics tools\" \"web analytics tools\" \"google analytics alternative\" \"google analytics alternatives\" \"privacy friendly analytics\" \"cookie free analytics\" \"free website analytics\" --domain simpleanalytics.com"
+  ],
+  "note": "Real HasData responses, trimmed to the fields the engine reads; pages kept as digests."
+}
