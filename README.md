@@ -119,7 +119,7 @@ Live results need a HasData API key. The free plan gives **1,000 credits a month
 
 So the free plan covers 30 to 60 page checks a month, or a weekly rank check of ten keywords plus about ten page checks.
 
-1. Sign up at [app.hasdata.com](https://app.hasdata.com) and copy your API key.
+1. Sign up at [app.hasdata.com](https://app.hasdata.com/sign-up) and copy your API key.
 2. Put it in your shell, not in a file inside the repo: `export HASDATA_API_KEY="your-key"`.
 3. Ask your agent: `/seo-gap "your keyword" https://your-site.com/your-page`.
 

@@ -27,7 +27,7 @@ Use `python3` (on Windows, `python`).
    - `--depth 1` to look for the page only on Google's first page (default: the first three pages).
    - `--pages 5` to open five pages above the user's (default 3; forums and videos are listed, not opened).
    - `--demo` replays a real recorded run with no key and no credits (`gap --demo` alone works).
-3. If the engine says `HASDATA_API_KEY` is not set, tell the user to get a key at https://app.hasdata.com
+3. If the engine says `HASDATA_API_KEY` is not set, tell the user to get a key at https://app.hasdata.com/sign-up
    (free plan: 1,000 credits a month, no card) and set it in their shell, and offer `--demo` meanwhile.
    Never ask for the key in the chat, never print it, never write it to a file.
 4. Show the output as printed (see "Presenting results"), then offer the next step it points to.
